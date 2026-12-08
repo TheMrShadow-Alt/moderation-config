@@ -1,6 +1,6 @@
 {
   "version": "0.2.7 [Beta]",
-  "lastUpdated": "2026-12-08T03:52:02.720Z",
+  "lastUpdated": "2026-12-08T03:54:44.960Z",
   "admins": [
     {
       "displayName": "ExampleAdmin",
@@ -54,6 +54,12 @@
     },
     {
       "displayName": "Bob",
+      "userId": "usr_2c382c53-e1c5-4e29-83ac-5774e57a995a",
+      "reason": "usr_2c382c53-e1c5-4e29-83ac-5774e57a995a",
+      "expires": "never"
+    },
+    {
+      "displayName": "Mr-bobby",
       "userId": "usr_2c382c53-e1c5-4e29-83ac-5774e57a995a",
       "reason": "LVO-Infringement",
       "expires": "never"
