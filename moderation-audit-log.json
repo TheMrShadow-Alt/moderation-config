@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "id": "audit_1796701911517",
+      "admin": "MrShadow",
+      "action": "update_config",
+      "target": "moderation-config.json",
+      "timestamp": "2026-12-08T03:51:51.517Z",
+      "summary": "Updated banned users"
+    },
+    {
       "id": "audit_1795131561410",
       "admin": "Junsson362",
       "action": "update_config",
