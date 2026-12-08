@@ -1,6 +1,6 @@
 {
   "version": "0.2.7 [Beta]",
-  "lastUpdated": "2026-11-19T23:39:19.677Z",
+  "lastUpdated": "2026-12-08T03:51:49.789Z",
   "admins": [
     {
       "displayName": "ExampleAdmin",
@@ -44,6 +44,18 @@
       "displayName": "Agent_Mossad",
       "userId": "usr_b3b8e232-108b-4368-bdba-78fc10fa375b",
       "reason": "Copyright Infringement/World Ripping",
+      "expires": "never"
+    },
+    {
+      "displayName": "Bob",
+      "userId": "usr_8f420446-24f3-4b3a-8e54-dbc2b782589b",
+      "reason": "LVO-Infringement",
+      "expires": "never"
+    },
+    {
+      "displayName": "Bob",
+      "userId": "usr_2c382c53-e1c5-4e29-83ac-5774e57a995a",
+      "reason": "LVO-Infringement",
       "expires": "never"
     }
   ],
